@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: #f2e7b5;
+}
+
+.banner {
+  background: linear-gradient(#d46f1e, #d06c1b, #c56116);
+  padding: 80px 0;
+  text-align: center;
+  color: black;
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.navbar {
+  background: #f5eec4;
+  padding: 20px;
+  text-align: center;
+  font-size: 22px;
+  word-spacing: 40px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: green;
+  font-weight: bold;
+}
+
+.container {
+  padding: 30px;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+p {
+  font-size: 20px;
+}

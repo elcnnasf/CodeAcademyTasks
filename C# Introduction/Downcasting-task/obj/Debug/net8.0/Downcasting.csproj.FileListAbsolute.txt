@@ -1,0 +1,14 @@
+C:\Users\hp\Desktop\Downcasting\bin\Debug\net8.0\Downcasting.exe
+C:\Users\hp\Desktop\Downcasting\bin\Debug\net8.0\Downcasting.deps.json
+C:\Users\hp\Desktop\Downcasting\bin\Debug\net8.0\Downcasting.runtimeconfig.json
+C:\Users\hp\Desktop\Downcasting\bin\Debug\net8.0\Downcasting.dll
+C:\Users\hp\Desktop\Downcasting\bin\Debug\net8.0\Downcasting.pdb
+C:\Users\hp\Desktop\Downcasting\obj\Debug\net8.0\Downcasting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\Downcasting\obj\Debug\net8.0\Downcasting.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\Downcasting\obj\Debug\net8.0\Downcasting.AssemblyInfo.cs
+C:\Users\hp\Desktop\Downcasting\obj\Debug\net8.0\Downcasting.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\Downcasting\obj\Debug\net8.0\Downcasting.dll
+C:\Users\hp\Desktop\Downcasting\obj\Debug\net8.0\refint\Downcasting.dll
+C:\Users\hp\Desktop\Downcasting\obj\Debug\net8.0\Downcasting.pdb
+C:\Users\hp\Desktop\Downcasting\obj\Debug\net8.0\Downcasting.genruntimeconfig.cache
+C:\Users\hp\Desktop\Downcasting\obj\Debug\net8.0\ref\Downcasting.dll

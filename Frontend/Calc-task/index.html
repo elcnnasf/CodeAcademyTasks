@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <title>Simple Calculator</title>
+</head>
+<body>
+
+  <div class="container">
+    <input type="number" id="num1" placeholder="Number-1">
+    <input type="number" id="num2" placeholder="Number-2">
+
+    <div class="btns">
+      <button class="add" onclick="calculate('+')">Toplama</button>
+      <button class="sub" onclick="calculate('-')">Çıxma</button>
+      <button class="mul" onclick="calculate('*')">Vurma</button>
+      <button class="div" onclick="calculate('/')">Bölmə</button>
+    </div>
+
+    <input type="text" id="result" placeholder="Nəticəni buraya yazdırın" readonly>
+  </div>
+    <script src="./assets/javaScript/script.js"></script>
+</body>
+</html>

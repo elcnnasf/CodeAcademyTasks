@@ -1,0 +1,75 @@
+.title-line {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.title-line::before,
+.title-line::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #c7c7c7; 
+}
+.title-line::before {
+    margin-right: 10px; 
+}
+
+.title-line span {
+    margin: 0 15px;      
+    font-size: 20px;
+    color: #555;           
+    font-weight: 500;
+}
+.Form {
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.CreateText {
+    text-align: center;
+    color: #777;
+    margin-bottom: 20px;
+}
+.Register {
+    background-color: #4CAF50; 
+    color: white;              
+    padding: 10px;             
+    border: none;              
+    border-radius: 5px;        
+    cursor: pointer;           
+    font-size: 16px;           
+}
+.Inputs {
+    padding: 45px;             
+    margin-bottom: 24px;      
+    border: 1px solid #ccc;   
+    border-radius: 5px;       
+    font-size: 14px;    
+    text-align: center;      
+}
+.input {
+    text-align: center;     
+    width: 250px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+.input::placeholder {
+    text-align: center;     
+    color: #999;
+}
+.Inputs input[type="text"],
+.Inputs input[type="email"],
+.Inputs input[type="password"] {
+    width: 100%;
+    padding: 12px;     
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 12px;   
+    text-align: center;
+}

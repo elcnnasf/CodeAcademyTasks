@@ -1,0 +1,59 @@
+.form-box{
+    width: 50%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 15px;
+    box-sizing: border-box;
+    background: #ffffff;
+}
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:#afdffc;
+    font-family: Arial, sans-serif;
+}
+button{
+    width: 10%;
+    text-align: center;
+    padding: 7px;
+    background: #4891fe;
+    border: none;
+    color: white;
+    font-size: 10px;
+    cursor: pointer;
+    border-style: double;
+    border-color: #000000;
+    display: block; 
+    width: fit-content; 
+    margin: 0 auto; 
+}
+.InputForm{
+    text-align:justify;
+}
+.AboutHuman1{
+        padding: 5px 10px;
+        width: 40px;
+        text-align: center;
+        box-shadow: 1px 1px 2px rgb(24, 24, 24);
+}
+.AboutHuman2{
+        padding: 5px 10px;
+        width: 40px;
+        text-align: center;
+        box-shadow: 1px 1px 2px rgb(24, 24, 24);
+}
+.AboutHuman3{
+        padding: 5px 10px;
+        width: 40px;
+        text-align: center;
+        box-shadow: 1px 1px 2px rgb(24, 24, 24);
+}
+
+.Aplication{
+    text-align: center;
+}

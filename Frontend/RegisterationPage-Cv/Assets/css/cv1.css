@@ -1,0 +1,69 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    padding: 20px;
+}
+
+.container {
+    width: 750px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+
+h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+h3 {
+    color: #888;
+    margin: 5px 0 0;
+}
+
+.contact p {
+    margin: 3px 0;
+    font-size: 14px;
+}
+
+.bio {
+    font-style: italic;
+    margin-top: 20px;
+    color: #555;
+}
+
+.section h2,
+.two-columns h2,
+.three-columns h2 {
+    color: #0c67d6;
+    margin-top: 30px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+}
+
+.date {
+    color: #888;
+    font-size: 14px;
+}
+
+.two-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.three-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+ul {
+    padding-left: 20px;
+}
